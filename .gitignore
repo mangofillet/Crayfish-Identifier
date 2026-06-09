@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Data and models (too large for git)
+data/raw/
+data/processed/
+data/augmented/
+models/saved/
+models/tflite/
+logs/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# uv
+.python-version
+uv.lock
+
+# Misc
+.DS_Store
+*.swp
+
+# Large video files
+*.mp4
+*.mov
