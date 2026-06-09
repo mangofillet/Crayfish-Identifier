@@ -26,6 +26,7 @@ uv.lock
 .DS_Store
 *.swp
 
-# Large video files
+# Large video files (exclude oversized background footage)
 *.mp4
 *.mov
+!Dashboard_images/crayfish_river.mp4
