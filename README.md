@@ -2,12 +2,12 @@
 ### AI-Powered Selective Crayfish Trap Controller
 
 <p align="center">
-  <img src="Dashboard_images/noble crayfish 4.webp"
-       alt="Noble crayfish (Astacus astacus) — Europe's native freshwater crayfish"
+  <img src="docs/demo.gif"
+       alt="CrayAlert distinguishes native noble crayfish (release) from invasive signal crayfish (trap)"
        width="720"/>
 </p>
 <p align="center">
-  <em>Noble crayfish (<strong>Astacus astacus</strong>) — Europe's native freshwater crayfish, now protected across most of its range</em>
+  <em>CrayAlert tells <strong>native</strong> noble crayfish (release) from <strong>invasive</strong> signal crayfish (trap) — the core of selective trapping.</em>
 </p>
 
 <p align="center">
