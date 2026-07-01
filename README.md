@@ -18,6 +18,8 @@
   <img src="https://img.shields.io/badge/License-MIT-lightgrey" alt="License"/>
 </p>
 
+> **What it demonstrates:** deep learning · computer vision · transfer learning (MobileNetV2 / TensorFlow) · image classification & model evaluation · real-time / edge inference · Python.
+
 ---
 
 ## The Problem
